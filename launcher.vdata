@@ -1,7 +1,6 @@
 {
-  "version": "&#00b4ff1.0.0",
-  "channel": "&astable",
-  "Whats New?": "&a+ Добавлены карты\n&b+ Новый дизайн\n&d+ Исправлены ошибки",
-  "image": "https://raw.githubusercontent.com/Scr1ptedTeam/Zenith-Launcher/main/release.png",
-  "installer": "https://github.com/Scr1ptedTeam/Zenith-Launcher/releases/download/v1.0.0/ZenithSetup.exe"
+  "version": "&#62D9FF1.0.0-beta",
+  "channel": "&dBeta",
+  "Whats New?": "&#62D9FFZenith Launcher · Beta 1.0.0&r\n\nНовый установщик показывает скорость и объём загрузки. Перед установкой он проверяет скачанные файлы.\n\n&a+ &rОбновлён интерфейс окон и чата.",
+  "installer": "https://github.com/Scr1ptedTeam/Zenith-Launcher/releases/download/v1.0.0-beta/Zenith-Setup.exe"
 }
