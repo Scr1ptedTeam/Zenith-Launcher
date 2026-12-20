@@ -1,6 +1,7 @@
 {
-  "version": "1.0.0",
-  "channel": "stable",
-  "Whats New?": "Test",
-  "installer": "https://github.com/OWNER/REPO/releases/download/v1.0.0/ZenithSetup.exe"
+  "version": "&#00b4ff1.0.0",
+  "channel": "&astable",
+  "Whats New?": "&a+ Добавлены карты\n&b+ Новый дизайн\n&d+ Исправлены ошибки",
+  "image": "https://raw.githubusercontent.com/Scr1ptedTeam/Zenith-Launcher/main/release.png",
+  "installer": "https://github.com/Scr1ptedTeam/Zenith-Launcher/releases/download/v1.0.0/ZenithSetup.exe"
 }
