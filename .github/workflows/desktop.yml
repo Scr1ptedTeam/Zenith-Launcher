@@ -10,7 +10,33 @@ on:
 permissions:
   contents: read
 jobs:
+  # Draft assets require collaborator access. Keep the token out of all build and test jobs.
+  input:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-22.04
+    permissions:
+      contents: write
+    env:
+      VERSION: ${{ inputs.version }}
+    steps:
+      - name: Fetch and verify the packaged release
+        env:
+          GH_TOKEN: ${{ github.token }}
+          ASSET: ${{ inputs.asset }}
+          DIGEST: ${{ inputs.sha256 }}
+        run: |
+          set -euo pipefail
+          [[ "$ASSET" =~ ^[0-9]+$ && "$DIGEST" =~ ^[a-f0-9]{64}$ && "$VERSION" =~ ^[0-9]+\.[0-9]+\.[0-9]+$ ]]
+          gh api -H 'Accept: application/octet-stream' "repos/$GITHUB_REPOSITORY/releases/assets/$ASSET" > launch.exe
+          echo "$DIGEST  launch.exe" | shasum -a 256 -c -
+      - uses: actions/upload-artifact@v6
+        with:
+          name: verified-input
+          path: launch.exe
+          compression-level: 0
+          retention-days: 1
   desktop:
+    needs: input
     strategy:
       fail-fast: false
       matrix:
@@ -27,16 +53,9 @@ jobs:
       run:
         shell: bash
     steps:
-      - name: Fetch and verify the packaged release
-        env:
-          GH_TOKEN: ${{ github.token }}
-          ASSET: ${{ inputs.asset }}
-          DIGEST: ${{ inputs.sha256 }}
-        run: |
-          set -euo pipefail
-          [[ "$ASSET" =~ ^[0-9]+$ && "$DIGEST" =~ ^[a-f0-9]{64}$ && "$VERSION" =~ ^[0-9]+\.[0-9]+\.[0-9]+$ ]]
-          gh api -H 'Accept: application/octet-stream' "repos/$GITHUB_REPOSITORY/releases/assets/$ASSET" > launch.exe
-          echo "$DIGEST  launch.exe" | shasum -a 256 -c -
+      - uses: actions/download-artifact@v7
+        with:
+          name: verified-input
       - uses: actions/setup-node@v6
         with:
           node-version: 22
