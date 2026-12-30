@@ -1,24 +1,18 @@
-// Zenith · одна строка на человека. Строки с // скрыты.
-// # Заголовок      > Подпись      Ник | Роль
-// &#RRGGBB цвет    &g#RRGGBB свечение    &l жирный    &o курсив    &n подчёркивание    &r сброс
-// Пример строки ниже можно скопировать и заменить имя.
-// &g#008CFF&#9CE9FF&lНик | &7Тестирование
-
 # &#FFDBB0&g#FF702CТем, кто создаёт Zenith
-&lScr1ptedTeam | Разработка лаунчера
+&#ecc983&g#ffaa00&lScr1ptedTeam&r&l | Разработка лаунчера
 
 # &#8AEAFF&g#008BFFТестирование
-Всем, кто проверяет ранние сборки
-> Спасибо за каждый скриншот и подробности о том, как повторить ошибку.
+&oВсем, кто проверяет ранние сборки
+> Milim
 
 # &#DEB5FF&g#A550FFСообщество
 Тем, кто зовёт друзей в комнаты Zenith
 > Благодаря вам мы узнаём, как лаунчер работает на разных компьютерах.
 
 # &#95F8DB&g#04BE96Проекты и инструменты
-Horizon | Minecraft на Rust
-Fabric  ·  Forge | Загрузчики модов
-Modrinth  ·  CurseForge | Каталоги контента
-Electron | Интерфейс лаунчера
+&#a98fffH&r&#a482fao&r&#9f75f6r&r&#9a69f1i&r&#945cecz&r&#8f4fe8o&r&#8a42e3n |&#f6f8ff&g#f6f8ff Minecraft на&r&#aaaaaa&g#aaaaaa &r&#f7570f&g#f7570fRust
+&#dbd0b4&g#dbd0b4Fabric &r&#f6f8ff&g#f6f8ff ·&r&#ffff55&g#ffff55  &r&#dfa86a&g#dfa86aForge |&#aaaaaa&g#aaaaaa Загрузчики модов
+&#1bd96a&g#1bd96aModrinth&r  ·  &#3b3b3b&g#3b3b3bCurse&r&#ff784d&g#ff784dForge&r | &#aaaaaa&g#aaaaaaКаталоги контента
+&#6cb7a8&g#65bdacElectron |&#aaaaaa&g#aaaaaa Интерфейс лаунчера
 
 &g#FF5791&#FFB2CD&lСпасибо, что играете вместе ♥
