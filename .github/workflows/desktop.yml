@@ -37,7 +37,7 @@ jobs:
           [[ "$ASSET" =~ ^[0-9]+$ && "$DIGEST" =~ ^[a-f0-9]{64}$ && "$VERSION" =~ ^[0-9]+\.[0-9]+\.[0-9]+$ ]]
           gh api -H 'Accept: application/octet-stream' "repos/$GITHUB_REPOSITORY/releases/assets/$ASSET" > launch.exe
           echo "$DIGEST  launch.exe" | shasum -a 256 -c -
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@v6
         with:
           node-version: 22
       - name: Prepare platform-neutral app
@@ -50,8 +50,8 @@ jobs:
           npm install --no-audit --no-fund electron-builder@26.18.0 @electron/asar@3.4.1 7zip-bin@5.2.0
           unpack=$(node -p "require('7zip-bin').path7za")
           chmod +x "$unpack"
-          "$unpack" e -y launch.exe '$PLUGINSDIR/app-64.7z'
-          "$unpack" x -y app-64.7z 'resources/app.asar' 'resources/app.asar.unpacked/*' 'resources/scripting/*'
+          # NSIS embeds a 7z payload. Extract the application without running Windows code.
+          "$unpack" x -t7z -y launch.exe 'resources/app.asar' 'resources/app.asar.unpacked/*' 'resources/scripting/*'
           test -f resources/app.asar.unpacked/node_modules/udx-native/prebuilds/$(node -p "process.platform+'-'+process.arch")/udx-native.node
           test ! -f resources/scripting/devkey.json
           node <<'JS'
@@ -98,7 +98,7 @@ jobs:
           fi
           test "$(wc -c < desktop.png)" -gt 50000
           shasum -a 256 out/ZenithLauncher-* | grep -E '\.(dmg|AppImage|deb)$'
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v6
         if: ${{ !inputs.test }}
         with:
           name: ${{ matrix.target }}
