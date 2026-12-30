@@ -1,7 +1,13 @@
 {
-  "version": "&#62D9FF2.0.6",
+  "version": "&#62D9FF2.0.7",
   "channel": "&aStable",
-  "Whats New?": "&#72E5FFПереключение без скачков&r\nПри переходе между Java Edition и Horizon кнопка «Играть», новости и комнаты остаются на месте. Сохраняются текущая новость, прокрутка и введённый код комнаты. Под кнопками Java теперь видны аккаунт и лимит памяти.",
-  "installer": "https://github.com/Scr1ptedTeam/Zenith-Launcher/releases/download/v2.0.6/ZenithLauncher-Setup-2.0.6.exe",
-  "richNotes": "&#72E5FF&lПереключение без скачков&r\nПри переходе между Java Edition и Horizon кнопка «Играть», новости и комнаты остаются на месте. Сохраняются текущая новость, прокрутка и введённый код комнаты. Под кнопками Java теперь видны аккаунт и лимит памяти."
+  "richNotes": "&#72E5FF&lZenith на Linux и macOS&r\nСборки для Linux x64 доступны в форматах AppImage и DEB. На Mac выберите DMG для Apple Silicon или Intel.\n\n&#FFCB91&lJava Edition и Horizon&r\nЛаунчер определяет систему и архитектуру, подбирает Java и скачивает подходящую сборку Horizon для Microsoft или офлайн-профиля.\n\n&#8DE8CB&lОбновления для вашей системы&r\nZenith скачивает пакет для установленной платформы. На macOS перенесите приложение из образа в «Программы». На Linux сохраните новый AppImage или установите DEB.",
+  "Whats New?": "&#72E5FFZenith на Linux и macOS&r\nСборки для Linux x64 доступны в форматах AppImage и DEB. На Mac выберите DMG для Apple Silicon или Intel.\n\n&#FFCB91Java Edition и Horizon&r\nЛаунчер определяет систему и архитектуру, подбирает Java и скачивает подходящую сборку Horizon для Microsoft или офлайн-профиля.\n\n&#8DE8CBОбновления для вашей системы&r\nZenith скачивает пакет для установленной платформы. На macOS перенесите приложение из образа в «Программы». На Linux сохраните новый AppImage или установите DEB.",
+  "installer": "https://github.com/Scr1ptedTeam/Zenith-Launcher/releases/download/v2.0.7/ZenithLauncher-Setup-2.0.7.exe",
+  "installers": {
+    "macos-arm64": "https://github.com/Scr1ptedTeam/Zenith-Launcher/releases/download/v2.0.7/ZenithLauncher-2.0.7-macos-arm64.dmg",
+    "macos-x64": "https://github.com/Scr1ptedTeam/Zenith-Launcher/releases/download/v2.0.7/ZenithLauncher-2.0.7-macos-x64.dmg",
+    "linux-x64-deb": "https://github.com/Scr1ptedTeam/Zenith-Launcher/releases/download/v2.0.7/ZenithLauncher-2.0.7-linux-x64.deb",
+    "linux-x64-appimage": "https://github.com/Scr1ptedTeam/Zenith-Launcher/releases/download/v2.0.7/ZenithLauncher-2.0.7-linux-x64.AppImage"
+  }
 }
