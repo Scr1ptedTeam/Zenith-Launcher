@@ -58,7 +58,7 @@ jobs:
           const fs=require('node:fs'), asar=require('@electron/asar');
           const file='resources/app.asar';
           if(JSON.parse(asar.extractFile(file,'package.json')).version!==process.env.VERSION)throw Error('version');
-          const icon=asar.extractFile(file,'renderer/assets/icon.png');
+          const icon=asar.extractFile(file,process.platform==='darwin'?'renderer/assets/icon-mac.png':'renderer/assets/icon.png');
           fs.writeFileSync('icon.png',icon);
           JS
       - name: Package native app
@@ -73,6 +73,7 @@ jobs:
             config:{appId:'dev.zenith.launcher',productName:'Zenith Launcher',electronVersion:'38.8.6',
               directories:{output:path.resolve('out')},npmRebuild:false,
               artifactName:'ZenithLauncher-'+process.env.VERSION+'-'+process.env.TARGET+'.${ext}',
+              fileAssociations:[{ext:'zmod',name:'Zenith Mod',role:'Editor'}],
               mac:{category:'public.app-category.games',icon:path.resolve('icon.png'),identity:'-',hardenedRuntime:false,notarize:false},
               linux:{category:'Game',executableName:'zenith-launcher',maintainer:'Scr1ptedTeam <Scr1ptedTeam@users.noreply.github.com>',icon:path.resolve('icon.png')},
               extraMetadata:{homepage:'https://github.com/Scr1ptedTeam/Zenith-Launcher'}
@@ -98,6 +99,32 @@ jobs:
           fi
           test "$(wc -c < desktop.png)" -gt 50000
           shasum -a 256 out/ZenithLauncher-* | grep -E '\.(dmg|AppImage|deb)$'
+      - name: Check packaged Java and Horizon integrations
+        timeout-minutes: 7
+        run: |
+          export ZENITH_HOME="$RUNNER_TEMP/zenith-games"
+          node <<'JS'
+          const asar=require('@electron/asar'),assert=require('node:assert/strict');
+          asar.extractAll('resources/app.asar','probe');
+          const builds=require('./probe/core/horizon-build'),java=require('./probe/core/java');
+          const {planLibraries}=require('./probe/core/install');
+          const {loadVersionJson,needsIntel}=require('./probe/core/versions');
+          (async()=>{
+            const v=await loadVersionJson('1.21.1');
+            const natives=planLibraries(v).natives.map(n=>n.file);
+            const platform=process.platform==='linux'?'linux':process.arch==='arm64'?'macos-arm64':'macos';
+            assert(natives.some(n=>n.endsWith('natives-'+platform+'.jar')));
+            if(process.platform==='darwin'&&process.arch==='arm64')assert(needsIntel(await loadVersionJson('1.8.9')));
+            const j=await java.probeJava(await java.ensureRuntime(v.javaVersion.component));
+            assert.equal(j.major,v.javaVersion.majorVersion);
+            console.log('PASS Java',j.version,platform);
+            for(const offline of [false,true]){
+              const digest=await builds.download(()=>{},offline);
+              const b=await builds.probe(digest,offline);
+              console.log('PASS Horizon',offline?'offline':'Microsoft',b.pin.version,b.build);
+            }
+          })().catch(e=>{console.error(e);process.exitCode=1});
+          JS
       - uses: actions/upload-artifact@v6
         if: ${{ !inputs.test }}
         with:
