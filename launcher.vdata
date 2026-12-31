@@ -1,13 +1,13 @@
 {
-  "version": "&#62D9FF2.0.9",
+  "version": "&#62D9FF2.0.10",
   "channel": "&aStable",
-  "richNotes": "&#FFAC68&lНовая установка&r\nВыберите NeoForge, Vanilla, Forge или Fabric. У каждого варианта теперь своя карточка. Импорт из файла доступен на том же экране.\n\n&#72E5FF&lСовместимые версии&r\nПосле выбора загрузчика Zenith покажет подходящие версии Minecraft. Название сборки заполнится автоматически, если оставить поле пустым.\n\n&#8DE8CB&lМоды по желанию&r\nДля NeoForge и Fabric на 1.21.1 можно включить готовый набор модов. Vanilla по умолчанию запускает оригинальную игру.",
-  "Whats New?": "&#FFAC68Новая установка&r\nВыберите NeoForge, Vanilla, Forge или Fabric. У каждого варианта теперь своя карточка. Импорт из файла доступен на том же экране.\n\n&#72E5FFСовместимые версии&r\nПосле выбора загрузчика Zenith покажет подходящие версии Minecraft. Название сборки заполнится автоматически, если оставить поле пустым.\n\n&#8DE8CBМоды по желанию&r\nДля NeoForge и Fabric на 1.21.1 можно включить готовый набор модов. Vanilla по умолчанию запускает оригинальную игру.",
-  "installer": "https://github.com/Scr1ptedTeam/Zenith-Launcher/releases/download/v2.0.9/ZenithLauncher-Setup-2.0.9.exe",
+  "richNotes": "&#FFAC68&lZenith HUD&r\nВключите Zenith HUD при создании сборки или в настройках установки. В игре нажмите правый Shift, чтобы открыть меню и редактор.\n\n&#72E5FF&lПоддержка версий&r\nРасширена поддержка Vanilla и Fabric с 1.14.4, Forge с 1.16.5 и NeoForge с 1.20.1. Добавлена отрисовка для ветки 26.x до 26.4.1. Сохранены адаптеры для 1.8.9 и 1.21.1. Совместимость зависит от сборки.\n\n&#8DE8CB&lТри новых виджета&r\nСкорость в блоках в секунду или км/ч, график FPS за 16 секунд и таймер сессии с режимом часов. Включайте их по отдельности, меняйте цвет, фон, размер и положение.",
+  "Whats New?": "&#FFAC68Zenith HUD&r\nВключите Zenith HUD при создании сборки или в настройках установки. В игре нажмите правый Shift, чтобы открыть меню и редактор.\n\n&#72E5FFПоддержка версий&r\nРасширена поддержка Vanilla и Fabric с 1.14.4, Forge с 1.16.5 и NeoForge с 1.20.1. Добавлена отрисовка для ветки 26.x до 26.4.1. Сохранены адаптеры для 1.8.9 и 1.21.1. Совместимость зависит от сборки.\n\n&#8DE8CBТри новых виджета&r\nСкорость в блоках в секунду или км/ч, график FPS за 16 секунд и таймер сессии с режимом часов. Включайте их по отдельности, меняйте цвет, фон, размер и положение.",
+  "installer": "https://github.com/Scr1ptedTeam/Zenith-Launcher/releases/download/v2.0.10/ZenithLauncher-Setup-2.0.10.exe",
   "installers": {
-    "macos-arm64": "https://github.com/Scr1ptedTeam/Zenith-Launcher/releases/download/v2.0.9/ZenithLauncher-2.0.9-macos-arm64.dmg",
-    "macos-x64": "https://github.com/Scr1ptedTeam/Zenith-Launcher/releases/download/v2.0.9/ZenithLauncher-2.0.9-macos-x64.dmg",
-    "linux-x64-deb": "https://github.com/Scr1ptedTeam/Zenith-Launcher/releases/download/v2.0.9/ZenithLauncher-2.0.9-linux-x64.deb",
-    "linux-x64-appimage": "https://github.com/Scr1ptedTeam/Zenith-Launcher/releases/download/v2.0.9/ZenithLauncher-2.0.9-linux-x64.AppImage"
+    "macos-arm64": "https://github.com/Scr1ptedTeam/Zenith-Launcher/releases/download/v2.0.10/ZenithLauncher-2.0.10-macos-arm64.dmg",
+    "macos-x64": "https://github.com/Scr1ptedTeam/Zenith-Launcher/releases/download/v2.0.10/ZenithLauncher-2.0.10-macos-x64.dmg",
+    "linux-x64-deb": "https://github.com/Scr1ptedTeam/Zenith-Launcher/releases/download/v2.0.10/ZenithLauncher-2.0.10-linux-x64.deb",
+    "linux-x64-appimage": "https://github.com/Scr1ptedTeam/Zenith-Launcher/releases/download/v2.0.10/ZenithLauncher-2.0.10-linux-x64.AppImage"
   }
 }
