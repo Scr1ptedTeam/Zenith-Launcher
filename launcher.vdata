@@ -1,13 +1,13 @@
 {
-  "version": "&#62D9FF2.0.8",
+  "version": "&#62D9FF2.0.9",
   "channel": "&aStable",
-  "richNotes": "&#FF9C57&lNeoForge в Java Edition&r\nВыберите Minecraft и версию NeoForge в новой установке. Доступны стабильные и бета-версии.\n\n&#72E5FF&lГотовая сборка 1.21.1&r\nШаблон NeoForge сразу скачает Sodium, Lithium и FerriteCore. В каталоге можно добавить другие моды под свою сборку.\n\n&#8DE8CB&lИгра с друзьями&r\nПоделитесь сборкой через .zpack или импортируйте .mrpack с NeoForge. Zenith установит указанную версию загрузчика.",
-  "Whats New?": "&#FF9C57NeoForge в Java Edition&r\nВыберите Minecraft и версию NeoForge в новой установке. Доступны стабильные и бета-версии.\n\n&#72E5FFГотовая сборка 1.21.1&r\nШаблон NeoForge сразу скачает Sodium, Lithium и FerriteCore. В каталоге можно добавить другие моды под свою сборку.\n\n&#8DE8CBИгра с друзьями&r\nПоделитесь сборкой через .zpack или импортируйте .mrpack с NeoForge. Zenith установит указанную версию загрузчика.",
-  "installer": "https://github.com/Scr1ptedTeam/Zenith-Launcher/releases/download/v2.0.8/ZenithLauncher-Setup-2.0.8.exe",
+  "richNotes": "&#FFAC68&lНовая установка&r\nВыберите NeoForge, Vanilla, Forge или Fabric. У каждого варианта теперь своя карточка. Импорт из файла доступен на том же экране.\n\n&#72E5FF&lСовместимые версии&r\nПосле выбора загрузчика Zenith покажет подходящие версии Minecraft. Название сборки заполнится автоматически, если оставить поле пустым.\n\n&#8DE8CB&lМоды по желанию&r\nДля NeoForge и Fabric на 1.21.1 можно включить готовый набор модов. Vanilla по умолчанию запускает оригинальную игру.",
+  "Whats New?": "&#FFAC68Новая установка&r\nВыберите NeoForge, Vanilla, Forge или Fabric. У каждого варианта теперь своя карточка. Импорт из файла доступен на том же экране.\n\n&#72E5FFСовместимые версии&r\nПосле выбора загрузчика Zenith покажет подходящие версии Minecraft. Название сборки заполнится автоматически, если оставить поле пустым.\n\n&#8DE8CBМоды по желанию&r\nДля NeoForge и Fabric на 1.21.1 можно включить готовый набор модов. Vanilla по умолчанию запускает оригинальную игру.",
+  "installer": "https://github.com/Scr1ptedTeam/Zenith-Launcher/releases/download/v2.0.9/ZenithLauncher-Setup-2.0.9.exe",
   "installers": {
-    "macos-arm64": "https://github.com/Scr1ptedTeam/Zenith-Launcher/releases/download/v2.0.8/ZenithLauncher-2.0.8-macos-arm64.dmg",
-    "macos-x64": "https://github.com/Scr1ptedTeam/Zenith-Launcher/releases/download/v2.0.8/ZenithLauncher-2.0.8-macos-x64.dmg",
-    "linux-x64-deb": "https://github.com/Scr1ptedTeam/Zenith-Launcher/releases/download/v2.0.8/ZenithLauncher-2.0.8-linux-x64.deb",
-    "linux-x64-appimage": "https://github.com/Scr1ptedTeam/Zenith-Launcher/releases/download/v2.0.8/ZenithLauncher-2.0.8-linux-x64.AppImage"
+    "macos-arm64": "https://github.com/Scr1ptedTeam/Zenith-Launcher/releases/download/v2.0.9/ZenithLauncher-2.0.9-macos-arm64.dmg",
+    "macos-x64": "https://github.com/Scr1ptedTeam/Zenith-Launcher/releases/download/v2.0.9/ZenithLauncher-2.0.9-macos-x64.dmg",
+    "linux-x64-deb": "https://github.com/Scr1ptedTeam/Zenith-Launcher/releases/download/v2.0.9/ZenithLauncher-2.0.9-linux-x64.deb",
+    "linux-x64-appimage": "https://github.com/Scr1ptedTeam/Zenith-Launcher/releases/download/v2.0.9/ZenithLauncher-2.0.9-linux-x64.AppImage"
   }
 }
