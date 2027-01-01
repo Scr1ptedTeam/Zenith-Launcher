@@ -4,10 +4,10 @@
 
 [**Скачать Zenith Launcher для Windows, Linux и macOS**](https://github.com/Scr1ptedTeam/Zenith-Launcher/releases/latest)
 
-## Zenith Create для Horizon
+## Create для Horizon
 
-[**Открыть исходники**](https://github.com/Scr1ptedTeam/Zenith-Create) · [Скачать бета-версию](https://github.com/Scr1ptedTeam/Zenith-Create/releases/tag/create-horizon-v0.2.0-beta.1) · [Инструкция по установке](https://github.com/Scr1ptedTeam/Zenith-Create/blob/main/PORT.md)
+В Zenith Launcher 2.0.12 откройте **Horizon → Каталог → Моды → Create**. Нажмите **Установить** или **Заменить**. Лаунчер загрузит пакет и ресурсы Create 6.0.10 автоматически. Выберите совместимую Nightly по [инструкции](https://github.com/Scr1ptedTeam/Zenith-Create/blob/main/PORT.md).
 
-Zenith Create — экспериментальный порт Create на Rust для Horizon. Перед установкой проверьте код Nightly в [таблице совместимости](https://github.com/Scr1ptedTeam/Zenith-Create#установка-на-windows). Для моделей и текстур потребуется оригинальный JAR Create 6.0.10 для NeoForge. Первую проверку проводите в новом мире.
+При замене Zenith Kinetics лаунчер сохранит старый мод в резервной копии. Блоки старой версии автоматически не конвертируются. Сделайте копию мира и начните с нового тестового сохранения.
 
-Бета-версия мода устанавливается отдельно. Для обычного обновления лаунчера используйте [стабильный релиз](https://github.com/Scr1ptedTeam/Zenith-Launcher/releases/latest).
+[Исходники порта](https://github.com/Scr1ptedTeam/Zenith-Create) · [Что изменилось в Beta 2](https://github.com/Scr1ptedTeam/Zenith-Create/releases/tag/create-horizon-v0.2.0-beta.2) · [Проверка игровых меню](https://github.com/Scr1ptedTeam/Zenith-Create/blob/main/GUI-TEST.md)
