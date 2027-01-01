@@ -1,28 +1,24 @@
-# &#FFDBB0&g#FF702CКоманда Zenith  ·  Team Zenith
-&#ECC983&g#FFAA00&lScr1ptedTeam&r | Разработка лаунчера  ·  Launcher development
+# &#FFDBB0&g#FF702CКоманда Zenith
+&#ECC983&g#FFAA00&lScr1ptedTeam&r | Разработка лаунчера
 
-# &#8AEAFF&g#008BFFТестирование  ·  Testing
+# &#8AEAFF&g#008BFFТестирование
 &#A7E8FF&g#008BFF&lMilim
 &oВсем, кто проверяет ранние сборки
-> To everyone who tests early builds
 
-# &#DEB5FF&g#A550FFСообщество  ·  Community
+# &#DEB5FF&g#A550FFСообщество
 Спасибо, что зовёте друзей в комнаты Zenith
 > Так мы узнаём, как лаунчер работает на разных компьютерах.
-Thanks for inviting friends to Zenith rooms
-> You help us see how the launcher runs on different computers.
 
-# &#FFCB91&g#DF652ACreate и физика  ·  Create and physics
-&#FFD19A&g#CF692F&lThe Create Team&r | Оригинальный мод Create  ·  The original Create mod
-&#88E0FF&g#007DC4&lpeshkapeshka&r  ·  Physblock contributors | Основа порта для Horizon  ·  The foundation of our Horizon port
+# &#FFCB91&g#DF652ACreate и физика
+&#FFD19A&g#CF692F&lThe Create Team&r | Оригинальный мод Create
+&#88E0FF&g#007DC4&lpeshkapeshka&r и команда Physblock | Основа порта для Horizon
 &#A2F5E1Create Simulated&r  ·  &#A2F5E1Aeronautics&r  ·  &#A2F5E1Offroad&r
-> Спасибо авторам модов  ·  Thanks to the mod developers
+&#ACBFFF&g#4C68BFSable&r | Физика оригинальных модов
 
-# &#95F8DB&g#04BE96Проекты  ·  Projects
-&#A98FFFH&r&#A482FAo&r&#9F75F6r&r&#9A69F1i&r&#945CECz&r&#8F4FE8o&r&#8A42E3n&r | Minecraft на Rust  ·  Minecraft in Rust
-&#DBD0B4Fabric&r  ·  &#DFA86AForge&r  ·  &#FF985BNeoForge&r | Загрузчики модов  ·  Mod loaders
-&#47DE8CModrinth&r  ·  &#F6F8FFCurse&r&#FF784DForge&r | Каталоги контента  ·  Content catalogs
-&#86DDD0&g#287F83Electron&r | Интерфейс лаунчера  ·  Launcher interface
+# &#95F8DB&g#04BE96Проекты и инструменты
+&#A98FFFH&r&#A482FAo&r&#9F75F6r&r&#9A69F1i&r&#945CECz&r&#8F4FE8o&r&#8A42E3n&r | Minecraft на Rust
+&#DBD0B4Fabric&r  ·  &#DFA86AForge&r  ·  &#FF985BNeoForge&r | Загрузчики модов
+&#47DE8CModrinth&r  ·  &#F6F8FFCurse&r&#FF784DForge&r | Каталоги контента
+&#86DDD0&g#287F83Electron&r | Интерфейс лаунчера
 
 &g#FF5791&#FFB2CD&lСпасибо, что играете вместе ♥
-&g#FF5791&#FFB2CD&lThanks for playing together ♥

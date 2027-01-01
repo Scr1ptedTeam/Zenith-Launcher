@@ -1,0 +1,24 @@
+# &#FFDBB0&g#FF702CTeam Zenith
+&#ECC983&g#FFAA00&lScr1ptedTeam&r | Launcher development
+
+# &#8AEAFF&g#008BFFTesting
+&#A7E8FF&g#008BFF&lMilim
+&oTo everyone who tests early builds
+
+# &#DEB5FF&g#A550FFCommunity
+Thanks for inviting friends to Zenith rooms
+> You help us see how the launcher runs on different computers.
+
+# &#FFCB91&g#DF652ACreate and physics
+&#FFD19A&g#CF692F&lThe Create Team&r | The original Create mod
+&#88E0FF&g#007DC4&lpeshkapeshka&r and the Physblock team | The foundation of our Horizon port
+&#A2F5E1Create Simulated&r  ·  &#A2F5E1Aeronautics&r  ·  &#A2F5E1Offroad&r
+&#ACBFFF&g#4C68BFSable&r | Physics for the original mods
+
+# &#95F8DB&g#04BE96Projects and tools
+&#A98FFFH&r&#A482FAo&r&#9F75F6r&r&#9A69F1i&r&#945CECz&r&#8F4FE8o&r&#8A42E3n&r | Minecraft in Rust
+&#DBD0B4Fabric&r  ·  &#DFA86AForge&r  ·  &#FF985BNeoForge&r | Mod loaders
+&#47DE8CModrinth&r  ·  &#F6F8FFCurse&r&#FF784DForge&r | Content catalogs
+&#86DDD0&g#287F83Electron&r | Launcher interface
+
+&g#FF5791&#FFB2CD&lThanks for playing together ♥
