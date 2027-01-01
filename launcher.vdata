@@ -1,13 +1,13 @@
 {
-  "version": "&#62D9FF2.0.13",
+  "version": "&#62D9FF2.0.14",
   "channel": "&aStable",
-  "richNotes": "&#FFAC68&lCreate · исправление памяти&r\nУстранена утечка при проверке рецептов на Depot под Deployer. Из-за неё Horizon отключал весь мод и блоки становились невидимыми.\n\n&#72E5FF&lГаечный ключ и опыт&r\nНаведите ключ на боковую грань Gearshift. Подсказка покажет новую ось. ПКМ по самородку опыта использует стопку, Shift + ПКМ — один предмет. Каждый даёт 3 опыта.\n\n&#8DE8CB&lЗагрузка из каталога&r\nПакеты Create загружаются из GitHub Releases, ресурсы — с Modrinth. Обновления под вашу Nightly проверяются автоматически. Для игры с друзьями обновите мод у всех участников. Перед запуском сделайте копию мира.",
-  "Whats New?": "&#FFAC68Create · исправление памяти&r\nУстранена утечка при проверке рецептов на Depot под Deployer. Из-за неё Horizon отключал весь мод и блоки становились невидимыми.\n\n&#72E5FFГаечный ключ и опыт&r\nНаведите ключ на боковую грань Gearshift. Подсказка покажет новую ось. ПКМ по самородку опыта использует стопку, Shift + ПКМ — один предмет. Каждый даёт 3 опыта.\n\n&#8DE8CBЗагрузка из каталога&r\nПакеты Create загружаются из GitHub Releases, ресурсы — с Modrinth. Обновления под вашу Nightly проверяются автоматически. Для игры с друзьями обновите мод у всех участников. Перед запуском сделайте копию мира.",
-  "installer": "https://github.com/Scr1ptedTeam/Zenith-Launcher/releases/download/v2.0.13/ZenithLauncher-Setup-2.0.13.exe",
+  "richNotes": "&#FFAC68&lCreate и Aeronautics&r\nНовая нативная сборка на основе Physblock. В Horizon откройте Каталог → Моды → Create. Нужны Windows x64, Microsoft и Horizon 26.4.1.\n\n&#72E5FF&lКонвейеры&r\nПри выборе второго вала частицы показывают путь ленты. Параллельный вал посередине становится шкивом. Shift + ПКМ отменяет выбор.\n\n&#8DE8CB&lОтдельные миры&r\nУстановка заменяет старый порт. Миры сохраняются отдельно, старые блоки не конвертируются. Отключите Create в разделе «Мои файлы», чтобы вернуться в обычный Horizon.",
+  "Whats New?": "Create и Aeronautics\nНовая нативная сборка на основе Physblock. В Horizon откройте Каталог → Моды → Create. Нужны Windows x64, Microsoft и Horizon 26.4.1.\n\nКонвейеры\nПри выборе второго вала частицы показывают путь ленты. Параллельный вал посередине становится шкивом. Shift + ПКМ отменяет выбор.\n\nОтдельные миры\nУстановка заменяет старый порт. Миры сохраняются отдельно, старые блоки не конвертируются. Отключите Create в разделе «Мои файлы», чтобы вернуться в обычный Horizon.",
+  "installer": "https://github.com/Scr1ptedTeam/Zenith-Launcher/releases/download/v2.0.14/ZenithLauncher-Setup-2.0.14.exe",
   "installers": {
-    "macos-arm64": "https://github.com/Scr1ptedTeam/Zenith-Launcher/releases/download/v2.0.13/ZenithLauncher-2.0.13-macos-arm64.dmg",
-    "macos-x64": "https://github.com/Scr1ptedTeam/Zenith-Launcher/releases/download/v2.0.13/ZenithLauncher-2.0.13-macos-x64.dmg",
-    "linux-x64-deb": "https://github.com/Scr1ptedTeam/Zenith-Launcher/releases/download/v2.0.13/ZenithLauncher-2.0.13-linux-x64.deb",
-    "linux-x64-appimage": "https://github.com/Scr1ptedTeam/Zenith-Launcher/releases/download/v2.0.13/ZenithLauncher-2.0.13-linux-x64.AppImage"
+    "macos-arm64": "https://github.com/Scr1ptedTeam/Zenith-Launcher/releases/download/v2.0.14/ZenithLauncher-2.0.14-macos-arm64.dmg",
+    "macos-x64": "https://github.com/Scr1ptedTeam/Zenith-Launcher/releases/download/v2.0.14/ZenithLauncher-2.0.14-macos-x64.dmg",
+    "linux-x64-deb": "https://github.com/Scr1ptedTeam/Zenith-Launcher/releases/download/v2.0.14/ZenithLauncher-2.0.14-linux-x64.deb",
+    "linux-x64-appimage": "https://github.com/Scr1ptedTeam/Zenith-Launcher/releases/download/v2.0.14/ZenithLauncher-2.0.14-linux-x64.AppImage"
   }
 }
