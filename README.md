@@ -6,10 +6,12 @@
 
 ## Create для Horizon
 
-В Zenith Launcher 2.0.13 откройте **Horizon → Каталог → Моды → Create**. Нажмите **Установить**, **Обновить** или **Заменить**. Лаунчер загрузит пакет и ресурсы Create 6.0.10 автоматически. Выберите совместимую Nightly по [инструкции](https://github.com/Scr1ptedTeam/Zenith-Create/blob/main/PORT.md).
+В Zenith Launcher 2.0.14 выберите **Horizon 26.4.1 → Каталог → Моды → Create → Установить**. Для мода нужны Windows x64 и аккаунт Microsoft с Minecraft Java Edition.
 
-Для включённого Create лаунчер проверяет [каталог GitHub](https://github.com/Scr1ptedTeam/Zenith-Create/blob/main/create-catalog.json) и обновляет пакет перед запуском. Пакеты скачиваются из GitHub Releases, ресурсы из Modrinth. В Beta 3 исправлена утечка памяти на Depot и Deployer. Ключ показывает новую ось механизма. ПКМ с самородками опыта тратит стопку, Shift + ПКМ тратит один самородок. [Игровые тесты](https://github.com/Scr1ptedTeam/Zenith-Create/blob/main/REGRESSION.md).
+Лаунчер скачает нативную сборку с GitHub и пять наборов ресурсов с Modrinth и Maven. Устанавливайте её, только если доверяете исходному коду. Сборка основана на [Physblock](https://github.com/peshkapeshka/physblock) и включает Aeronautics. Компилятор не нужен.
 
-При замене Zenith Kinetics лаунчер сохранит старый мод в резервной копии. Блоки старой версии автоматически не конвертируются. Сделайте копию мира и начните с нового тестового сохранения.
+Нажмите **Играть** и создайте новый мир. Чтобы проложить конвейер, нажмите ПКМ по первому валу и наведите прицел на второй. Зелёные частицы показывают допустимый путь. Параллельный вал между ними станет шкивом.
 
-[Исходники порта](https://github.com/Scr1ptedTeam/Zenith-Create) · [Что изменилось в Beta 3](https://github.com/Scr1ptedTeam/Zenith-Create/releases/tag/create-horizon-v0.2.0-beta.3) · [Проверка игровых меню](https://github.com/Scr1ptedTeam/Zenith-Create/blob/main/GUI-TEST.md)
+Включённый Create использует отдельную папку миров. Чтобы вернуться к обычным сохранениям, отключите его в **Каталог → Моды → Мои файлы**. Установка убирает старый порт из активных модов. Старые блоки не переносятся. Не открывайте мир со старыми механизмами без резервной копии.
+
+[Исходный код](https://github.com/Scr1ptedTeam/Zenith-Create) · [Create 0.1.8](https://github.com/Scr1ptedTeam/Zenith-Create/releases/tag/create-native-v0.1.8)
