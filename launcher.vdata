@@ -1,13 +1,13 @@
 {
-  "version": "&#62D9FF2.0.12",
+  "version": "&#62D9FF2.0.13",
   "channel": "&aStable",
-  "richNotes": "&#FFAC68&lCreate в каталоге Horizon&r\nОткройте «Каталог → Моды → Create». Лаунчер загрузит пакет для вашей Nightly с GitHub и ресурсы Create 6.0.10 с Modrinth. Отдельный установщик больше не нужен.\n\n&#72E5FF&lРегулировка скорости&r\nНаведите прицел на панель с числом и удерживайте ПКМ. Колесо мыши меняет обороты. Отпустите кнопку, чтобы применить настройку.\n\n&#8DE8CB&lПереход с Zenith Kinetics&r\nПри замене старый мод переносится в резервную копию. Старые блоки не конвертируются. Проверяйте Create в новом мире. Поддержка 26.3 экспериментальная.",
-  "Whats New?": "&#FFAC68Create в каталоге Horizon&r\nОткройте «Каталог → Моды → Create». Лаунчер загрузит пакет для вашей Nightly с GitHub и ресурсы Create 6.0.10 с Modrinth. Отдельный установщик больше не нужен.\n\n&#72E5FFРегулировка скорости&r\nНаведите прицел на панель с числом и удерживайте ПКМ. Колесо мыши меняет обороты. Отпустите кнопку, чтобы применить настройку.\n\n&#8DE8CBПереход с Zenith Kinetics&r\nПри замене старый мод переносится в резервную копию. Старые блоки не конвертируются. Проверяйте Create в новом мире. Поддержка 26.3 экспериментальная.",
-  "installer": "https://github.com/Scr1ptedTeam/Zenith-Launcher/releases/download/v2.0.12/ZenithLauncher-Setup-2.0.12.exe",
+  "richNotes": "&#FFAC68&lCreate · исправление памяти&r\nУстранена утечка при проверке рецептов на Depot под Deployer. Из-за неё Horizon отключал весь мод и блоки становились невидимыми.\n\n&#72E5FF&lГаечный ключ и опыт&r\nНаведите ключ на боковую грань Gearshift. Подсказка покажет новую ось. ПКМ по самородку опыта использует стопку, Shift + ПКМ — один предмет. Каждый даёт 3 опыта.\n\n&#8DE8CB&lЗагрузка из каталога&r\nПакеты Create загружаются из GitHub Releases, ресурсы — с Modrinth. Обновления под вашу Nightly проверяются автоматически. Для игры с друзьями обновите мод у всех участников. Перед запуском сделайте копию мира.",
+  "Whats New?": "&#FFAC68Create · исправление памяти&r\nУстранена утечка при проверке рецептов на Depot под Deployer. Из-за неё Horizon отключал весь мод и блоки становились невидимыми.\n\n&#72E5FFГаечный ключ и опыт&r\nНаведите ключ на боковую грань Gearshift. Подсказка покажет новую ось. ПКМ по самородку опыта использует стопку, Shift + ПКМ — один предмет. Каждый даёт 3 опыта.\n\n&#8DE8CBЗагрузка из каталога&r\nПакеты Create загружаются из GitHub Releases, ресурсы — с Modrinth. Обновления под вашу Nightly проверяются автоматически. Для игры с друзьями обновите мод у всех участников. Перед запуском сделайте копию мира.",
+  "installer": "https://github.com/Scr1ptedTeam/Zenith-Launcher/releases/download/v2.0.13/ZenithLauncher-Setup-2.0.13.exe",
   "installers": {
-    "macos-arm64": "https://github.com/Scr1ptedTeam/Zenith-Launcher/releases/download/v2.0.12/ZenithLauncher-2.0.12-macos-arm64.dmg",
-    "macos-x64": "https://github.com/Scr1ptedTeam/Zenith-Launcher/releases/download/v2.0.12/ZenithLauncher-2.0.12-macos-x64.dmg",
-    "linux-x64-deb": "https://github.com/Scr1ptedTeam/Zenith-Launcher/releases/download/v2.0.12/ZenithLauncher-2.0.12-linux-x64.deb",
-    "linux-x64-appimage": "https://github.com/Scr1ptedTeam/Zenith-Launcher/releases/download/v2.0.12/ZenithLauncher-2.0.12-linux-x64.AppImage"
+    "macos-arm64": "https://github.com/Scr1ptedTeam/Zenith-Launcher/releases/download/v2.0.13/ZenithLauncher-2.0.13-macos-arm64.dmg",
+    "macos-x64": "https://github.com/Scr1ptedTeam/Zenith-Launcher/releases/download/v2.0.13/ZenithLauncher-2.0.13-macos-x64.dmg",
+    "linux-x64-deb": "https://github.com/Scr1ptedTeam/Zenith-Launcher/releases/download/v2.0.13/ZenithLauncher-2.0.13-linux-x64.deb",
+    "linux-x64-appimage": "https://github.com/Scr1ptedTeam/Zenith-Launcher/releases/download/v2.0.13/ZenithLauncher-2.0.13-linux-x64.AppImage"
   }
 }
