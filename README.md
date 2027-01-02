@@ -6,17 +6,23 @@
 
 ## Create для Horizon
 
-В Zenith Launcher 2.0.17 выберите **Horizon 26.4.1 → Каталог → Моды → Create → Установить**. Для мода нужны Windows x64 и аккаунт Microsoft с Minecraft Java Edition.
+В Zenith Launcher 2.0.18 выберите **Horizon 26.4.1 → Каталог → Моды → Create → Установить**. Нужна Windows x64. Для игры по нику выберите **Horizon Offline → 26.4.1 → Create**. Потребуются локальные ресурсы или оригинальный JAR Minecraft 26.4.1. Для первой установки нужен интернет. Профили Offline и Microsoft используют отдельные миры.
 
 Лаунчер скачает нативную сборку с GitHub и пять наборов ресурсов с Modrinth и Maven. Устанавливайте её, только если доверяете исходному коду. Сборка основана на [Physblock](https://github.com/peshkapeshka/physblock) и [Physblock Aeronautics](https://github.com/peshkapeshka/physblock-aeronautics). Компилятор не нужен.
 
-Если стоит Create 0.1.8–0.1.10, нажмите **Обновить** на карточке мода. [Create 0.1.11](https://github.com/Scr1ptedTeam/Zenith-Create/releases/tag/create-native-v0.1.11) объединяет Aeronautics, Simulated и Offroad в одной вкладке с работающими ручками, рычагом тяги, штурвалом и редактором печатной машинки. [Статус 58 основных позиций](https://github.com/Scr1ptedTeam/Zenith-Create/blob/create-native-v0.1.11/FEATURES.md) показывает, что проверено в игре и где лежит реализация.
+Если стоит Create 0.1.8–0.1.11, нажмите **Обновить** на карточке мода. [Create 0.1.12](https://github.com/Scr1ptedTeam/Zenith-Create/releases/tag/create-native-v0.1.12) объединяет Aeronautics, Simulated и Offroad в одной вкладке с работающими ручками, рычагом тяги, штурвалом и редактором печатной машинки. [Статус 58 основных позиций](https://github.com/Scr1ptedTeam/Zenith-Create/blob/create-native-v0.1.12/FEATURES.md) показывает, что проверено в игре и где лежит реализация.
 
 Нажмите **Играть** и создайте новый мир. Чтобы проложить конвейер, нажмите ПКМ по первому валу и наведите прицел на второй. Зелёные частицы показывают допустимый путь. Параллельный вал между ними станет шкивом.
 
 Включённый Create использует отдельную папку миров. Чтобы вернуться к обычным сохранениям, отключите его в **Каталог → Моды → Мои файлы**. Установка убирает старый порт из активных модов. Старые блоки не переносятся. Не открывайте мир со старыми механизмами без резервной копии.
 
 [Исходный код](https://github.com/Scr1ptedTeam/Zenith-Create)
+
+## Discord Rich Presence
+
+Во время игры нажмите **Ctrl + Shift + Space** (резервное сочетание **Ctrl + Alt + Z**). Включите показ статуса в оверлее или настройках. Zenith передаёт версию игры, загрузчик или Create, тип сетевой игры и время начала сессии. Для статуса должен работать настольный Discord. Чат комнаты остаётся внутри Zenith.
+
+**English** · Choose Horizon Offline → 26.4.1 → Create on Windows x64. Use your nickname and local Minecraft 26.4.1 files. Installation needs an internet connection. Press Ctrl + Shift + Space during play to enable Discord Rich Presence. Zenith room chat is separate from Discord.
 
 ## RU / EN
 

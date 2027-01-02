@@ -1,14 +1,14 @@
 {
-  "version": "&#62D9FF2.0.17",
+  "version": "&#62D9FF2.0.18",
   "channel": "&aStable",
-  "richNotes": "&#FFB477&lCreate 0.1.11 · За штурвалом&r\nУдерживайте ПКМ и двигайте мышью. Штурвал поворачивается, а рычаг тяги меняет сигнал от 0 до 15. За железную ручку можно тянуть собранную конструкцию.\n\n&#73DBFF&lМеханизмы крупным планом&r\nНа машинке появились клавиши. Shift + ПКМ открывает их настройку. Портативный двигатель расходует топливо, видны поршень и вал.\n\n&#8BEDB3&lКак обновить&r\nHorizon 26.4.1 → Каталог → Моды → Create → Обновить. Нужны Windows x64 и аккаунт Microsoft. Перед открытием старого мира сделайте копию.",
-  "Whats New?": "&#FFB477Create 0.1.11 · За штурвалом&r\nУдерживайте ПКМ и двигайте мышью. Штурвал поворачивается, а рычаг тяги меняет сигнал от 0 до 15. За железную ручку можно тянуть собранную конструкцию.\n\n&#73DBFFМеханизмы крупным планом&r\nНа машинке появились клавиши. Shift + ПКМ открывает их настройку. Портативный двигатель расходует топливо, видны поршень и вал.\n\n&#8BEDB3Как обновить&r\nHorizon 26.4.1 → Каталог → Моды → Create → Обновить. Нужны Windows x64 и аккаунт Microsoft. Перед открытием старого мира сделайте копию.",
-  "installer": "https://github.com/Scr1ptedTeam/Zenith-Launcher/releases/download/v2.0.17/ZenithLauncher-Setup-2.0.17.exe",
+  "richNotes": "&#FFB477&lCreate 0.1.12 · Horizon Offline&r\nНа Windows x64 выберите Horizon Offline → 26.4.1 → Create и укажите ник. Нужны локальные ресурсы Minecraft 26.4.1 или оригинальный JAR. Миры гостя, Microsoft и старой сборки 26.3 хранятся отдельно.\n\n&#8BEDB3&lТочный сигнал&r\nРычаг тяги и аналоговый рычаг Create питают только блок крепления. Обновите Create в каталоге.\n\n&#98A7FF&lDiscord и игровой оверлей&r\nНажмите Ctrl + Shift + Space во время игры. Видны версия и время сессии, в комнате доступен чат. Включите Discord Rich Presence в оверлее или настройках. Ник, IP и код комнаты скрыты.",
+  "Whats New?": "&#FFB477Create 0.1.12 · Horizon Offline&r\nНа Windows x64 выберите Horizon Offline → 26.4.1 → Create и укажите ник. Нужны локальные ресурсы Minecraft 26.4.1 или оригинальный JAR. Миры гостя, Microsoft и старой сборки 26.3 хранятся отдельно.\n\n&#8BEDB3Точный сигнал&r\nРычаг тяги и аналоговый рычаг Create питают только блок крепления. Обновите Create в каталоге.\n\n&#98A7FFDiscord и игровой оверлей&r\nНажмите Ctrl + Shift + Space во время игры. Видны версия и время сессии, в комнате доступен чат. Включите Discord Rich Presence в оверлее или настройках. Ник, IP и код комнаты скрыты.",
+  "installer": "https://github.com/Scr1ptedTeam/Zenith-Launcher/releases/download/v2.0.18/ZenithLauncher-Setup-2.0.18.exe",
   "installers": {
-    "macos-arm64": "https://github.com/Scr1ptedTeam/Zenith-Launcher/releases/download/v2.0.17/ZenithLauncher-2.0.17-macos-arm64.dmg",
-    "macos-x64": "https://github.com/Scr1ptedTeam/Zenith-Launcher/releases/download/v2.0.17/ZenithLauncher-2.0.17-macos-x64.dmg",
-    "linux-x64-deb": "https://github.com/Scr1ptedTeam/Zenith-Launcher/releases/download/v2.0.17/ZenithLauncher-2.0.17-linux-x64.deb",
-    "linux-x64-appimage": "https://github.com/Scr1ptedTeam/Zenith-Launcher/releases/download/v2.0.17/ZenithLauncher-2.0.17-linux-x64.AppImage"
+    "macos-arm64": "https://github.com/Scr1ptedTeam/Zenith-Launcher/releases/download/v2.0.18/ZenithLauncher-2.0.18-macos-arm64.dmg",
+    "macos-x64": "https://github.com/Scr1ptedTeam/Zenith-Launcher/releases/download/v2.0.18/ZenithLauncher-2.0.18-macos-x64.dmg",
+    "linux-x64-deb": "https://github.com/Scr1ptedTeam/Zenith-Launcher/releases/download/v2.0.18/ZenithLauncher-2.0.18-linux-x64.deb",
+    "linux-x64-appimage": "https://github.com/Scr1ptedTeam/Zenith-Launcher/releases/download/v2.0.18/ZenithLauncher-2.0.18-linux-x64.AppImage"
   },
   "localized": true
 }
