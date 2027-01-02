@@ -1,14 +1,14 @@
 {
-  "version": "&#62D9FF2.0.18",
+  "version": "&#62D9FF2.0.19",
   "channel": "&aStable",
-  "richNotes": "&#FFB477&lCreate 0.1.12 · Horizon Offline&r\nНа Windows x64 выберите Horizon Offline → 26.4.1 → Create и укажите ник. Нужны локальные ресурсы Minecraft 26.4.1 или оригинальный JAR. Миры гостя, Microsoft и старой сборки 26.3 хранятся отдельно.\n\n&#8BEDB3&lТочный сигнал&r\nРычаг тяги и аналоговый рычаг Create питают только блок крепления. Обновите Create в каталоге.\n\n&#98A7FF&lDiscord и игровой оверлей&r\nНажмите Ctrl + Shift + Space во время игры. Видны версия и время сессии, в комнате доступен чат. Включите Discord Rich Presence в оверлее или настройках. Ник, IP и код комнаты скрыты.",
-  "Whats New?": "&#FFB477Create 0.1.12 · Horizon Offline&r\nНа Windows x64 выберите Horizon Offline → 26.4.1 → Create и укажите ник. Нужны локальные ресурсы Minecraft 26.4.1 или оригинальный JAR. Миры гостя, Microsoft и старой сборки 26.3 хранятся отдельно.\n\n&#8BEDB3Точный сигнал&r\nРычаг тяги и аналоговый рычаг Create питают только блок крепления. Обновите Create в каталоге.\n\n&#98A7FFDiscord и игровой оверлей&r\nНажмите Ctrl + Shift + Space во время игры. Видны версия и время сессии, в комнате доступен чат. Включите Discord Rich Presence в оверлее или настройках. Ник, IP и код комнаты скрыты.",
-  "installer": "https://github.com/Scr1ptedTeam/Zenith-Launcher/releases/download/v2.0.18/ZenithLauncher-Setup-2.0.18.exe",
+  "richNotes": "&#98A7FF&lZenith в Discord&r\nСтатус появляется, как только вы открываете лаунчер. Во время игры видны версия, режим и время сессии. После выхода из игры снова отображается Zenith Launcher.\n\n&#62D9FF&lИграйте вместе&r\nPLAY NOW открывает последнюю версию Zenith для Windows, macOS и Linux. Кнопка Discord ведёт на сервер сообщества. Ссылку также можно найти в настройках и оверлее Ctrl + Shift + Space.\n\nВидимость активности регулируется в Discord. Ник, адрес сервера и код комнаты остаются скрыты.",
+  "Whats New?": "&#98A7FFZenith в Discord&r\nСтатус появляется, как только вы открываете лаунчер. Во время игры видны версия, режим и время сессии. После выхода из игры снова отображается Zenith Launcher.\n\n&#62D9FFИграйте вместе&r\nPLAY NOW открывает последнюю версию Zenith для Windows, macOS и Linux. Кнопка Discord ведёт на сервер сообщества. Ссылку также можно найти в настройках и оверлее Ctrl + Shift + Space.\n\nВидимость активности регулируется в Discord. Ник, адрес сервера и код комнаты остаются скрыты.",
+  "installer": "https://github.com/Scr1ptedTeam/Zenith-Launcher/releases/download/v2.0.19/ZenithLauncher-Setup-2.0.19.exe",
   "installers": {
-    "macos-arm64": "https://github.com/Scr1ptedTeam/Zenith-Launcher/releases/download/v2.0.18/ZenithLauncher-2.0.18-macos-arm64.dmg",
-    "macos-x64": "https://github.com/Scr1ptedTeam/Zenith-Launcher/releases/download/v2.0.18/ZenithLauncher-2.0.18-macos-x64.dmg",
-    "linux-x64-deb": "https://github.com/Scr1ptedTeam/Zenith-Launcher/releases/download/v2.0.18/ZenithLauncher-2.0.18-linux-x64.deb",
-    "linux-x64-appimage": "https://github.com/Scr1ptedTeam/Zenith-Launcher/releases/download/v2.0.18/ZenithLauncher-2.0.18-linux-x64.AppImage"
+    "macos-arm64": "https://github.com/Scr1ptedTeam/Zenith-Launcher/releases/download/v2.0.19/ZenithLauncher-2.0.19-macos-arm64.dmg",
+    "macos-x64": "https://github.com/Scr1ptedTeam/Zenith-Launcher/releases/download/v2.0.19/ZenithLauncher-2.0.19-macos-x64.dmg",
+    "linux-x64-deb": "https://github.com/Scr1ptedTeam/Zenith-Launcher/releases/download/v2.0.19/ZenithLauncher-2.0.19-linux-x64.deb",
+    "linux-x64-appimage": "https://github.com/Scr1ptedTeam/Zenith-Launcher/releases/download/v2.0.19/ZenithLauncher-2.0.19-linux-x64.AppImage"
   },
   "localized": true
 }

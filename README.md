@@ -6,7 +6,7 @@
 
 ## Create для Horizon
 
-В Zenith Launcher 2.0.18 выберите **Horizon 26.4.1 → Каталог → Моды → Create → Установить**. Нужна Windows x64. Для игры по нику выберите **Horizon Offline → 26.4.1 → Create**. Потребуются локальные ресурсы или оригинальный JAR Minecraft 26.4.1. Для первой установки нужен интернет. Профили Offline и Microsoft используют отдельные миры.
+В Zenith Launcher 2.0.19 выберите **Horizon 26.4.1 → Каталог → Моды → Create → Установить**. Нужна Windows x64. Для игры по нику выберите **Horizon Offline → 26.4.1 → Create**. Потребуются локальные ресурсы или оригинальный JAR Minecraft 26.4.1. Для первой установки нужен интернет. Профили Offline и Microsoft используют отдельные миры.
 
 Лаунчер скачает нативную сборку с GitHub и пять наборов ресурсов с Modrinth и Maven. Устанавливайте её, только если доверяете исходному коду. Сборка основана на [Physblock](https://github.com/peshkapeshka/physblock) и [Physblock Aeronautics](https://github.com/peshkapeshka/physblock-aeronautics). Компилятор не нужен.
 
@@ -20,9 +20,11 @@
 
 ## Discord Rich Presence
 
-Во время игры нажмите **Ctrl + Shift + Space** (резервное сочетание **Ctrl + Alt + Z**). Включите показ статуса в оверлее или настройках. Zenith передаёт версию игры, загрузчик или Create, тип сетевой игры и время начала сессии. Для статуса должен работать настольный Discord. Чат комнаты остаётся внутри Zenith.
+Когда открыт Zenith, в настольном Discord отображается **Zenith Launcher**. После запуска игры статус показывает её версию, загрузчик или Create, режим и время сессии. После выхода из игры возвращается статус лаунчера. Ник, IP и код комнаты скрыты. Видимость активности настраивается в Discord.
 
-**English** · Choose Horizon Offline → 26.4.1 → Create on Windows x64. Use your nickname and local Minecraft 26.4.1 files. Installation needs an internet connection. Press Ctrl + Shift + Space during play to enable Discord Rich Presence. Zenith room chat is separate from Discord.
+Кнопка **PLAY NOW** ведёт на [последний релиз](https://github.com/Scr1ptedTeam/Zenith-Launcher/releases/latest), **Discord** открывает [сервер Zenith](https://discord.gg/GqdN7BUVVc). Ссылка на сервер также доступна в настройках и игровом оверлее **Ctrl + Shift + Space** (резервное сочетание **Ctrl + Alt + Z**). Чат комнаты остаётся внутри Zenith.
+
+**English** · Choose Horizon Offline → 26.4.1 → Create on Windows x64. Use your nickname and local Minecraft 26.4.1 files. Installation needs an internet connection. Discord Rich Presence starts with Zenith. PLAY NOW opens the latest release. [Join our Discord](https://discord.gg/GqdN7BUVVc) from the status, Settings or the Ctrl + Shift + Space overlay. Zenith room chat is separate from Discord.
 
 ## RU / EN
 
