@@ -6,11 +6,11 @@
 
 ## Create для Horizon
 
-В Zenith Launcher 2.0.16 выберите **Horizon 26.4.1 → Каталог → Моды → Create → Установить**. Для мода нужны Windows x64 и аккаунт Microsoft с Minecraft Java Edition.
+В Zenith Launcher 2.0.17 выберите **Horizon 26.4.1 → Каталог → Моды → Create → Установить**. Для мода нужны Windows x64 и аккаунт Microsoft с Minecraft Java Edition.
 
-Лаунчер скачает нативную сборку с GitHub и пять наборов ресурсов с Modrinth и Maven. Устанавливайте её, только если доверяете исходному коду. Сборка основана на [Physblock](https://github.com/peshkapeshka/physblock) и включает Aeronautics. Компилятор не нужен.
+Лаунчер скачает нативную сборку с GitHub и пять наборов ресурсов с Modrinth и Maven. Устанавливайте её, только если доверяете исходному коду. Сборка основана на [Physblock](https://github.com/peshkapeshka/physblock) и [Physblock Aeronautics](https://github.com/peshkapeshka/physblock-aeronautics). Компилятор не нужен.
 
-Если стоит Create 0.1.8 или 0.1.9, нажмите **Обновить** на карточке мода. [Create 0.1.10](https://github.com/Scr1ptedTeam/Zenith-Create/releases/tag/create-native-v0.1.10) объединяет Aeronautics, Simulated и Offroad в одной вкладке и добавляет логику передач, датчиков и редстоуна. [Статус 58 основных позиций](https://github.com/Scr1ptedTeam/Zenith-Create/blob/create-native-v0.1.10/FEATURES.md) показывает, какие механики перенесены, а какие пока представлены моделями.
+Если стоит Create 0.1.8–0.1.10, нажмите **Обновить** на карточке мода. [Create 0.1.11](https://github.com/Scr1ptedTeam/Zenith-Create/releases/tag/create-native-v0.1.11) объединяет Aeronautics, Simulated и Offroad в одной вкладке с работающими ручками, рычагом тяги, штурвалом и редактором печатной машинки. [Статус 58 основных позиций](https://github.com/Scr1ptedTeam/Zenith-Create/blob/create-native-v0.1.11/FEATURES.md) показывает, что проверено в игре и где лежит реализация.
 
 Нажмите **Играть** и создайте новый мир. Чтобы проложить конвейер, нажмите ПКМ по первому валу и наведите прицел на второй. Зелёные частицы показывают допустимый путь. Параллельный вал между ними станет шкивом.
 

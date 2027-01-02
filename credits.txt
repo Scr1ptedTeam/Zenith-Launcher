@@ -11,7 +11,7 @@
 
 # &#FFCB91&g#DF652ACreate и физика
 &#FFD19A&g#CF692F&lThe Create Team&r | Оригинальный мод Create
-&#88E0FF&g#007DC4&lpeshkapeshka&r и команда Physblock | Основа порта для Horizon
+&#88E0FF&g#007DC4&lpeshkapeshka&r и команда Physblock | Physblock и Physblock Aeronautics для Horizon
 &#A2F5E1Create Simulated&r  ·  &#A2F5E1Aeronautics&r  ·  &#A2F5E1Offroad&r
 &#ACBFFF&g#4C68BFSable&r | Физика оригинальных модов
 

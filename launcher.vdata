@@ -1,14 +1,14 @@
 {
-  "version": "&#62D9FF2.0.16",
+  "version": "&#62D9FF2.0.17",
   "channel": "&aStable",
-  "richNotes": "&#FFB477&lCreate Aeronautics&r\nТри модуля теперь в одной вкладке. Сначала идут сборка и полёт, затем управление, датчики, редстоун, транспорт и инструменты. Цветовые варианты собраны в конце.\n\n&#73DBFF&lСигналы и вращение&r\nПодайте сигнал на одну из сторон направленного редуктора, чтобы выбрать направление вращения. На обе сразу — чтобы остановить выход. Аналоговая передача меняет соотношение скоростей вала и шестерни.\n\n&#BDA5FF&lПроверьте на практике&r\nСоедините датчик высоты с редстоуном. Подайте сигнал сзади на аккумулятор, затем сбоку, чтобы разрядить его. Индуктор постепенно повторяет входной сигнал.\n\n&#FFCF87&lКак установить&r\nHorizon 26.4.1 → Каталог → Моды → Create → Обновить. Для Create 0.1.10 нужны Windows x64 и аккаунт Microsoft. Перенос механик ещё идёт. Часть предметов пока имеет только модель.",
-  "Whats New?": "&#FFB477Create Aeronautics&r\nТри модуля теперь в одной вкладке. Сначала идут сборка и полёт, затем управление, датчики, редстоун, транспорт и инструменты. Цветовые варианты собраны в конце.\n\n&#73DBFFСигналы и вращение&r\nПодайте сигнал на одну из сторон направленного редуктора, чтобы выбрать направление вращения. На обе сразу — чтобы остановить выход. Аналоговая передача меняет соотношение скоростей вала и шестерни.\n\n&#BDA5FFПроверьте на практике&r\nСоедините датчик высоты с редстоуном. Подайте сигнал сзади на аккумулятор, затем сбоку, чтобы разрядить его. Индуктор постепенно повторяет входной сигнал.\n\n&#FFCF87Как установить&r\nHorizon 26.4.1 → Каталог → Моды → Create → Обновить. Для Create 0.1.10 нужны Windows x64 и аккаунт Microsoft. Перенос механик ещё идёт. Часть предметов пока имеет только модель.",
-  "installer": "https://github.com/Scr1ptedTeam/Zenith-Launcher/releases/download/v2.0.16/ZenithLauncher-Setup-2.0.16.exe",
+  "richNotes": "&#FFB477&lCreate 0.1.11 · За штурвалом&r\nУдерживайте ПКМ и двигайте мышью. Штурвал поворачивается, а рычаг тяги меняет сигнал от 0 до 15. За железную ручку можно тянуть собранную конструкцию.\n\n&#73DBFF&lМеханизмы крупным планом&r\nНа машинке появились клавиши. Shift + ПКМ открывает их настройку. Портативный двигатель расходует топливо, видны поршень и вал.\n\n&#8BEDB3&lКак обновить&r\nHorizon 26.4.1 → Каталог → Моды → Create → Обновить. Нужны Windows x64 и аккаунт Microsoft. Перед открытием старого мира сделайте копию.",
+  "Whats New?": "&#FFB477Create 0.1.11 · За штурвалом&r\nУдерживайте ПКМ и двигайте мышью. Штурвал поворачивается, а рычаг тяги меняет сигнал от 0 до 15. За железную ручку можно тянуть собранную конструкцию.\n\n&#73DBFFМеханизмы крупным планом&r\nНа машинке появились клавиши. Shift + ПКМ открывает их настройку. Портативный двигатель расходует топливо, видны поршень и вал.\n\n&#8BEDB3Как обновить&r\nHorizon 26.4.1 → Каталог → Моды → Create → Обновить. Нужны Windows x64 и аккаунт Microsoft. Перед открытием старого мира сделайте копию.",
+  "installer": "https://github.com/Scr1ptedTeam/Zenith-Launcher/releases/download/v2.0.17/ZenithLauncher-Setup-2.0.17.exe",
   "installers": {
-    "macos-arm64": "https://github.com/Scr1ptedTeam/Zenith-Launcher/releases/download/v2.0.16/ZenithLauncher-2.0.16-macos-arm64.dmg",
-    "macos-x64": "https://github.com/Scr1ptedTeam/Zenith-Launcher/releases/download/v2.0.16/ZenithLauncher-2.0.16-macos-x64.dmg",
-    "linux-x64-deb": "https://github.com/Scr1ptedTeam/Zenith-Launcher/releases/download/v2.0.16/ZenithLauncher-2.0.16-linux-x64.deb",
-    "linux-x64-appimage": "https://github.com/Scr1ptedTeam/Zenith-Launcher/releases/download/v2.0.16/ZenithLauncher-2.0.16-linux-x64.AppImage"
+    "macos-arm64": "https://github.com/Scr1ptedTeam/Zenith-Launcher/releases/download/v2.0.17/ZenithLauncher-2.0.17-macos-arm64.dmg",
+    "macos-x64": "https://github.com/Scr1ptedTeam/Zenith-Launcher/releases/download/v2.0.17/ZenithLauncher-2.0.17-macos-x64.dmg",
+    "linux-x64-deb": "https://github.com/Scr1ptedTeam/Zenith-Launcher/releases/download/v2.0.17/ZenithLauncher-2.0.17-linux-x64.deb",
+    "linux-x64-appimage": "https://github.com/Scr1ptedTeam/Zenith-Launcher/releases/download/v2.0.17/ZenithLauncher-2.0.17-linux-x64.AppImage"
   },
   "localized": true
 }
